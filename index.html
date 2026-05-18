@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="/FormPage" method="get">
+        <label for="Uname">Name:</label>
+        <input type="text" id="Uname" name="Uname" placeholder="Enter your name:">
+        <br><br>
+
+        <label for="Email">Email:</label>
+        <input type="email" id="email" name="Email" placeholder="abcd@gmail.com">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="Password" maxlength="10" minlength="6">
+        <br><br>
+
+        <label for="Gender">Gender:</label><br>
+        <input type="radio" name="Gender" id="male" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="Gender" id="Female" value="Female">
+        <label for="Female">Female</label>
+        <br><br>
+        <label for="Department">Select your Department:</label>
+        <select name="Department" id="Department">
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="AIML">AIML</option>
+            <option value="Chemical">Chemical</option>
+            <option value="civil">Civil</option>
+        </select><br><br>
+
+        <label for="Fav_language">Select your Fav_language:</label><br>
+        <input type="radio" id="html" name="Language" value="HTML" checked="checked" required="required">
+        <label for="html">HTML</label>
+
+        <input type="radio" id="css"  name="Language" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="radio" id="php" name="Language" value="PHP">
+        <label for="php">PHP</label>
+        <br><br>
+
+        <label for="module">Have completed Modules:</label><br>
+        <input type="checkbox" name="module1" id="module1" value="module1">
+        <label for="module1">Module1</label><br>
+
+        <input type="checkbox" name="module2" id="module2" value="module2">
+        <label for="module2">Module2</label><br>
+
+        <input type="checkbox" name="module3" id="module3" value="module3">
+        <label for="module3">Module3</label><br><br>
+
+        <label for="CourseReview">Enter your Course Review Here:</label><br>
+        <textarea name="CourseReview" id="CourseReview" cols="30" rows="5"></textarea><br><br>
+
+        <input type="submit" value="submit" style="margin-left: 4.5%;" > 
+        <input type="reset" value="reset">
+        <img src="C:\Users\Shivam yogesh chaube\Pictures\Screenshots\Screenshot 2026-04-06 141525.png" alt="amazon">
+        <video  controls loop muted width="400" height="200">
+            <source  src = "C:\Users\Shivam yogesh chaube\Pictures\Camera Roll\WIN_20260514_11_14_50_Pro.mp4">
+        </video>
+       <audio controls autoplay muted loop> 
+        <source src="C:\Users\Shivam yogesh chaube\Downloads\makabhosda_aag.mp3">
+       </audio>
+   
+   <iframe
+    src="https://www.youtube.com/embed/OYGgATugCXo?si=7s7xzMJeGB5zClaw"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen height="300" width="700"
+></iframe>
+    </form>
+</body>
+</html>
